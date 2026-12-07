@@ -1,0 +1,5 @@
+v4_00_append.py：['数量が未確定']。
+v4_01_table.py：ノート3000、ペン1000（2行・2列）。
+v4_02_excel.py：練習.xlsx、1シート（Sheet1）、同じ2行。DataFrameのindex列は出力しない。
+v4a_excel_summary.py：売上集計概要.xlsx、集計概要1シート。対象ファイル2、入力14、正常11、除外3、正常明細売上15300、暫定・要確認。部署別・商品別・不備一覧のシェル表示はV3bと同じ。
+v4a_rename_report.py：売上集計概要_練習.xlsx、内容はV4aと同じ。
